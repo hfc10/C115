@@ -6,6 +6,12 @@ O cliente se conecta ao servidor, recebe perguntas sorteadas e ao final recebe a
 
 ---
 
+## 👥 Nome
+
+- Henrique Fonseca de Castro
+
+---
+
 ## 📂 Estrutura do Projeto
 mini-kahoot/
 │
@@ -28,6 +34,7 @@ Não é necessário instalar bibliotecas externas.
 ### 1️⃣ Iniciar o servidor
 
 Abra um terminal e digite: python server.py
+
 O servidor ficará aguardando conexão na porta 5000.
 
 ---
@@ -35,6 +42,7 @@ O servidor ficará aguardando conexão na porta 5000.
 ### 2️⃣ Iniciar o cliente
 
 Para iniciar o cliente abra outro terminal e digite: python cliente.py
+
 Digite seu nome e responda às 3 perguntas sorteadas.
 
 ---
