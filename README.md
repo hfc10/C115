@@ -14,10 +14,15 @@ O cliente se conecta ao servidor, recebe perguntas sorteadas e ao final recebe a
 
 ## 📂 Estrutura do Projeto
 mini-kahoot/
+
 │
+
 ├── server.py → Servidor responsável por enviar as perguntas e corrigir
+
 ├── client.py → Cliente que responde o quiz
+
 └── README.md → Documentação do projeto
+
 
 ---
 
